@@ -1,4 +1,4 @@
-:HL["/_next/static/css/d59ef8dafad20989.css","style"]
-:HL["/assets/theme-signal.webp","image"]
+:HL["/_next/static/css/ab842fc6dc6a3996.css","style"]
+:HL["/assets/theme-dark.png","image"]
 :HL["/assets/sonar-logo.svg","image"]
 0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"ZR64aFvM-C-AfXCBLcVdj"}
